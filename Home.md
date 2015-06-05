@@ -4,7 +4,7 @@
 <h2>Current Dev Stage </h2>
 The main stage we are in is Planning, we are writing the story and developing the characters, along with the game Mechanics and GUI.
 
-As far as releases go we are barely in the In-dev or Pre-Alpha stage, nothing works (or is even is written, code wise) and there are no executable builds. 
+As far as releases go we are in the In-dev or Pre-Alpha stage, things work, but may be broken and we have one executable release (with more to come). A preview to say the least.  
 
 <h2>Characters</h2>
 * Hirohito - The Protagonist for out game
