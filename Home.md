@@ -10,7 +10,7 @@ As far as releases go we are in the In-dev or Pre-Alpha stage, things work, but 
 * Hirohito - The Protagonist for out game
 * Mana - She is an Artificial Intelligence or AI. she is Curious but shy, especially around people other than Hirohito
 * Real Girl (name yet Decided) - a friend to Hirohito, Confident, Outgoing, but a Tsundere (does not accept or realize their feelings, thus send mixed signals or end up beating up the one they love).
-* Male Freind - 
+* Takashi - Hirohito's friend.
 
 <h2>Story</h2>
 
